@@ -10,8 +10,8 @@ This repository implements **OcclusionCBF**, a safety filter for robot navigatio
 <div align="center">
 
 [[Project Page]](https://www.taekyung.me/occlusion-cbf)
-[[Paper]](REPLACE_WITH_PAPER_URL)
-[[Video]](REPLACE_WITH_VIDEO_URL)
+[[Paper]](https://arxiv.org/abs/2609.06342)
+[[Video]](https://www.youtube.com/watch?v=csfJzw1GwJo&feature=youtu.be)
 [[Web Demo]](https://occlusion-cbf.taekyung.me/)
 [[Research Group]](https://dasc-lab.github.io/)
 
@@ -99,8 +99,8 @@ If you find this repository useful, please consider citing our paper:
 ```
 @inproceedings{kim2026occlusioncbf,
   author  = {Kim, Taekyung and Park, Hun Kuk and Wada, Renya and Atanasov, Nikolay and Koga, Shumon and Panagou, Dimitra},
-  title   = {OcclusionCBF: Safe Robot Navigation with Occluded Dynamic Obstacles},
-  booktitle = {arXiv preprint },
+  title   = {OcclusionCBF: Backup Control Barrier Functions for Safe Navigation Among Hidden Dynamic Obstacles},
+  booktitle = {arXiv preprint arXiv:2609.06342},
   shorttitle = {OcclusionCBF},
   year    = {2026}
 }
