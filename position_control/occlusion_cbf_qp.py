@@ -1968,7 +1968,8 @@ class OcclusionCBFQP:
 
             Lfh_b_T = grad_h_b_T @ (Phi_T @ f_term_use)
             Lgh_b_T = grad_h_b_T @ (Phi_T @ g_term_use)
-            rhs_b = float(Lfh_b_T + self._alpha(h_b_T))
+            dh_dq_T = self._occ_smax(phi_T[0:2].flatten(), term_scn, self.T_horizon)[3]
+            rhs_b = float(Lfh_b_T + dh_dq_T + self._alpha(h_b_T))
 
             A_list.append(-Lgh_b_T)
             b_list.append([[rhs_b]])
